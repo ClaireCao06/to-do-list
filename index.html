@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>To-Do List</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  </head>
+
+  <body>
+    <div class="container">
+      <h1>To-Do List</h1>
+
+      <!-- Teammate input -->
+      <section class="section-input">
+        <div class="input-group">
+          <input type="text" id="teammateName" placeholder="Teammate Name" />
+          <button onclick="addTeammate()">Add</button>
+        </div>
+      </section>
+
+      <!-- Task input -->
+      <section class="section-input">
+        <div class="input-group">
+          <select id="teammateSelector">
+            <option value="" disabled selected>Assign to</option>
+          </select>
+          <input type="text" id="taskName" placeholder="Task" />
+          <input type="date" id="dueDate" />
+          <button onclick="addTask()">Assign</button>
+        </div>
+      </section>
+
+      <!-- Task list (empty at start) -->
+      <section class="section-list">
+        <hr />
+        <div id="taskList">
+          <p>No tasks right now. Please add a teammate and assign a task.</p>
+        </div>
+        <hr />
+      </section>
+
+      <!-- Reset/Clear -->
+      <div class="reset-group">
+        <button id="deleteCompleted">Clear Completed</button>
+        <button id="reset">Reset</button>
+      </div>
+    </div>
+
+    <script src="main.js"></script>
+  </body>
+</html>
